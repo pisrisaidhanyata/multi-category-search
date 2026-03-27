@@ -1,0 +1,197 @@
+/* RESET */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #131921;
+  padding: 12px 40px;
+  color: white;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* SEARCH CENTER */
+.search-section {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.search-section input {
+  width: 80%;
+  max-width: 650px;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+  font-size: 14px;
+}
+
+/* RIGHT SIDE */
+.header-right {
+  display: flex;
+  gap: 25px;
+  align-items: center;
+}
+
+.header-right a {
+  color: white;
+  text-decoration: none;
+}
+
+/* NAVBAR */
+.navbar {
+  width: 100%;
+  background: #232f3e;
+  color: white;
+  padding: 12px 60px;
+  display: flex;
+  gap: 40px;
+}
+
+.navbar span {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.navbar span:hover {
+  color: #ff9900;
+}
+
+/* HERO */
+.hero {
+  width: 100%;
+  height: 400px;
+  background-image: url("https://images.unsplash.com/photo-1607083206968-13611e3d76db?auto=format&fit=crop&w=1500&q=80");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  padding-left: 80px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 45px;
+  margin: 0;
+}
+
+.hero-content p {
+  margin: 15px 0;
+  font-size: 18px;
+}
+
+.hero-content button {
+  padding: 10px 25px;
+  background: #ff9900;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+}
+
+.hero-content button:hover {
+  background: #e68900;
+}
+
+/* PRODUCTS */
+.products-section {
+  width: 100%;
+  padding: 40px 60px;
+  background: #f3f3f3;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 25px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 15px;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* IMAGE FIX */
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;   /* IMPORTANT → fixes broken images */
+  border-radius: 6px;
+}
+
+/* TEXT */
+.card h3 {
+  font-size: 16px;
+  margin: 10px 0;
+}
+
+.card p {
+  font-weight: bold;
+  color: #b12704;
+}
+/* LOGIN PAGE CENTER */
+.login-page {
+  height: 80vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f3f3f3;
+}
+
+/* LOGIN BOX */
+.login-box {
+  width: 350px;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+  text-align: center;
+}
+
+/* INPUTS ONE BELOW ANOTHER */
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+/* BUTTON */
+.login-btn {
+  width: 100%;
+  padding: 12px;
+  background: #ff9900;
+  border: none;
+  color: white;
+  font-size: 16px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* FOOTER */
+.footer {
+  width: 100%;
+  background: #131921;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
